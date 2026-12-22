@@ -1,0 +1,267 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // -------------------------------------------------------------------------
+    // Helper Primitives
+    // -------------------------------------------------------------------------
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'elvysmoutou6@gmail.com' ||
+        request.auth.token.email == 'moutouelvys7@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidAdminRole(data) {
+      return data.keys().hasAll(['email', 'role', 'createdAt'])
+        && data.keys().hasOnly(['email', 'role', 'createdAt'])
+        && data.email is string && data.email.size() >= 5 && data.email.size() <= 160
+        && data.role is string && data.role == 'owner'
+        && data.createdAt is timestamp;
+    }
+
+    function isValidSubject(data) {
+      return data.keys().hasAll(['ownerId', 'name', 'slug', 'shortDesc', 'sortOrder', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'name', 'slug', 'shortDesc', 'sortOrder', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 80
+        && data.slug is string && data.slug.size() >= 2 && data.slug.size() <= 80 && data.slug.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.shortDesc is string && data.shortDesc.size() <= 240
+        && data.sortOrder is int && data.sortOrder >= 0 && data.sortOrder <= 1000
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidChapter(data) {
+      return data.keys().hasAll(['ownerId', 'subjectId', 'title', 'summary', 'sortOrder', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'subjectId', 'title', 'summary', 'sortOrder', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && isValidId(data.subjectId)
+        && data.title is string && data.title.size() >= 2 && data.title.size() <= 160
+        && data.summary is string && data.summary.size() <= 400
+        && data.sortOrder is int && data.sortOrder >= 0 && data.sortOrder <= 1000
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidLesson(data) {
+      return data.keys().hasAll([
+          'ownerId', 'subjectId', 'chapterId', 'title', 'summary',
+          'isFree', 'isPublished', 'estimatedMinutes', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'subjectId', 'chapterId', 'title', 'summary',
+          'isFree', 'isPublished', 'estimatedMinutes', 'updatedAt'
+        ])
+        && isValidId(data.ownerId)
+        && isValidId(data.subjectId)
+        && isValidId(data.chapterId)
+        && data.title is string && data.title.size() >= 2 && data.title.size() <= 160
+        && data.summary is string && data.summary.size() <= 400
+        && data.isFree is bool
+        && data.isPublished is bool
+        && data.estimatedMinutes is int && data.estimatedMinutes >= 1 && data.estimatedMinutes <= 180
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSettings(data) {
+      return data.keys().hasAll([
+          'monthlyPriceFcfa', 'passBepcPriceFcfa', 'examDateIso',
+          'whatsappPhone', 'mtnMomoNumber', 'airtelMoneyNumber',
+          'paymentAccountName', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'monthlyPriceFcfa', 'passBepcPriceFcfa', 'examDateIso',
+          'whatsappPhone', 'mtnMomoNumber', 'airtelMoneyNumber',
+          'paymentAccountName', 'updatedAt'
+        ])
+        && data.monthlyPriceFcfa is int && data.monthlyPriceFcfa >= 100 && data.monthlyPriceFcfa <= 500000
+        && data.passBepcPriceFcfa is int && data.passBepcPriceFcfa >= 100 && data.passBepcPriceFcfa <= 1000000
+        && data.examDateIso is string && data.examDateIso.size() == 10 && data.examDateIso.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && data.whatsappPhone is string && data.whatsappPhone.size() >= 7 && data.whatsappPhone.size() <= 20
+        && data.mtnMomoNumber is string && data.mtnMomoNumber.size() >= 7 && data.mtnMomoNumber.size() <= 20
+        && data.airtelMoneyNumber is string && data.airtelMoneyNumber.size() >= 7 && data.airtelMoneyNumber.size() <= 20
+        && data.paymentAccountName is string && data.paymentAccountName.size() >= 2 && data.paymentAccountName.size() <= 100
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUserPrivate(data, userId) {
+      return data.keys().hasAll(['userId', 'displayName', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['userId', 'email', 'displayName', 'createdAt', 'updatedAt'])
+        && isValidId(data.userId) && data.userId == userId
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 100
+        && (!('email' in data) || (data.email is string && data.email.size() <= 160))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // -------------------------------------------------------------------------
+    // /test/connection (startup connectivity probe)
+    // -------------------------------------------------------------------------
+    match /test/connection {
+      allow get: if true;
+    }
+
+    // -------------------------------------------------------------------------
+    // /admins/{adminId}
+    // -------------------------------------------------------------------------
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && (isOwner(adminId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(adminId)
+        && isAdmin()
+        && isValidAdminRole(incoming())
+        && incoming().createdAt == request.time;
+      allow update: if isValidId(adminId)
+        && isAdmin()
+        && isValidAdminRole(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'role']);
+      allow delete: if isValidId(adminId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // /subjects/{subjectId}
+    // -------------------------------------------------------------------------
+    match /subjects/{subjectId} {
+      allow get: if isValidId(subjectId);
+      allow list: if true;
+      allow create: if isValidId(subjectId)
+        && isAdmin()
+        && isValidSubject(incoming())
+        && incoming().ownerId == request.auth.uid
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(subjectId)
+        && isAdmin()
+        && isValidSubject(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['name', 'slug', 'shortDesc', 'sortOrder', 'updatedAt']);
+      allow delete: if isValidId(subjectId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // /chapters/{chapterId}
+    // -------------------------------------------------------------------------
+    match /chapters/{chapterId} {
+      allow get: if isValidId(chapterId);
+      allow list: if true;
+      allow create: if isValidId(chapterId)
+        && isAdmin()
+        && isValidChapter(incoming())
+        && incoming().ownerId == request.auth.uid
+        && exists(/databases/$(database)/documents/subjects/$(incoming().subjectId))
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(chapterId)
+        && isAdmin()
+        && isValidChapter(incoming())
+        && incoming().ownerId == existing().ownerId
+        && exists(/databases/$(database)/documents/subjects/$(incoming().subjectId))
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['subjectId', 'title', 'summary', 'sortOrder', 'updatedAt']);
+      allow delete: if isValidId(chapterId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // /lessons/{lessonId}
+    // -------------------------------------------------------------------------
+    match /lessons/{lessonId} {
+      allow get: if isValidId(lessonId) && (existing().isPublished == true || isAdmin());
+      allow list: if existing().isPublished == true || isAdmin();
+      allow create: if isValidId(lessonId)
+        && isAdmin()
+        && isValidLesson(incoming())
+        && incoming().ownerId == request.auth.uid
+        && exists(/databases/$(database)/documents/subjects/$(incoming().subjectId))
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(lessonId)
+        && isAdmin()
+        && isValidLesson(incoming())
+        && incoming().ownerId == existing().ownerId
+        && exists(/databases/$(database)/documents/subjects/$(incoming().subjectId))
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'subjectId', 'chapterId', 'title', 'summary',
+          'isFree', 'isPublished', 'estimatedMinutes', 'updatedAt'
+        ]);
+      allow delete: if isValidId(lessonId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // /settings/{settingId}
+    // -------------------------------------------------------------------------
+    match /settings/{settingId} {
+      allow get: if isValidId(settingId) && settingId == 'public';
+      allow list: if false;
+      allow create: if isValidId(settingId)
+        && settingId == 'public'
+        && isAdmin()
+        && isValidSettings(incoming())
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(settingId)
+        && settingId == 'public'
+        && isAdmin()
+        && isValidSettings(incoming())
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'monthlyPriceFcfa', 'passBepcPriceFcfa', 'examDateIso',
+          'whatsappPhone', 'mtnMomoNumber', 'airtelMoneyNumber',
+          'paymentAccountName', 'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    // -------------------------------------------------------------------------
+    // /users/{userId}/private/{docId} (PII Isolated)
+    // -------------------------------------------------------------------------
+    match /users/{userId}/private/{docId} {
+      allow get: if isValidId(userId) && isValidId(docId) && (isOwner(userId) || isAdmin());
+      allow list: if isOwner(userId) || isAdmin();
+      allow create: if isValidId(userId)
+        && isValidId(docId)
+        && isVerifiedUser()
+        && isOwner(userId)
+        && isValidUserPrivate(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isValidId(docId)
+        && isVerifiedUser()
+        && (isOwner(userId) || isAdmin())
+        && isValidUserPrivate(incoming(), userId)
+        && incoming().userId == existing().userId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'updatedAt']);
+      allow delete: if isValidId(userId) && isValidId(docId) && (isOwner(userId) || isAdmin());
+    }
+  }
+}

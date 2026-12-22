@@ -1,0 +1,1632 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "track-bepc-3e",
+      "code": "bepc-3e",
+      "label": "BEPC (3e)",
+      "levelLabel": "Premier cycle — Classe de 3e",
+      "isVisibleInApp": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "track-tle-a",
+      "code": "terminale-a",
+      "label": "Terminale A",
+      "levelLabel": "Second cycle — Série littéraire",
+      "isVisibleInApp": false,
+      "sortOrder": 2
+    },
+    {
+      "id": "track-tle-c",
+      "code": "terminale-c",
+      "label": "Terminale C",
+      "levelLabel": "Second cycle — Sciences exactes",
+      "isVisibleInApp": false,
+      "sortOrder": 3
+    },
+    {
+      "id": "track-tle-d",
+      "code": "terminale-d",
+      "label": "Terminale D",
+      "levelLabel": "Second cycle — Sciences naturelles",
+      "isVisibleInApp": false,
+      "sortOrder": 4
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subj-maths",
+      "trackId": "track-bepc-3e",
+      "slug": "mathematiques",
+      "name": "Mathématiques",
+      "shortDesc": "Calcul numérique, géométrie, Thalès, Pythagore et équations du BEPC.",
+      "coverImage": "/src/assets/images/subject_maths_1797947524783.jpg",
+      "accentHex": "#F5C451",
+      "sortOrder": 1,
+      "isExample": true
+    },
+    {
+      "id": "subj-francais",
+      "trackId": "track-bepc-3e",
+      "slug": "francais",
+      "name": "Français",
+      "shortDesc": "Dictée et questions, grammaire, conjugaison et expression écrite.",
+      "coverImage": "/src/assets/images/subject_letters_1797947525872.jpg",
+      "accentHex": "#F5C451",
+      "sortOrder": 2,
+      "isExample": true
+    },
+    {
+      "id": "subj-pc",
+      "trackId": "track-bepc-3e",
+      "slug": "sciences-physiques",
+      "name": "Sciences Physiques",
+      "shortDesc": "Électricité, loi d’Ohm, optique, mécanique et chimie des solutions.",
+      "coverImage": "/src/assets/images/subject_sciences_1797947523539.jpg",
+      "accentHex": "#2ECC8F",
+      "sortOrder": 3,
+      "isExample": true
+    },
+    {
+      "id": "subj-svt",
+      "trackId": "track-bepc-3e",
+      "slug": "svt",
+      "name": "SVT",
+      "shortDesc": "Nutrition, circulation sanguine, système nerveux et reproduction.",
+      "coverImage": "/src/assets/images/subject_sciences_1797947523539.jpg",
+      "accentHex": "#2ECC8F",
+      "sortOrder": 4,
+      "isExample": true
+    },
+    {
+      "id": "subj-hg",
+      "trackId": "track-bepc-3e",
+      "slug": "histoire-geographie",
+      "name": "Histoire-Géographie",
+      "shortDesc": "Histoire contemporaine du Congo et de l’Afrique, géographie et civisme.",
+      "coverImage": "/src/assets/images/subject_letters_1797947525872.jpg",
+      "accentHex": "#F5C451",
+      "sortOrder": 5,
+      "isExample": true
+    },
+    {
+      "id": "subj-anglais",
+      "trackId": "track-bepc-3e",
+      "slug": "anglais",
+      "name": "Anglais",
+      "shortDesc": "Compréhension de texte, temps verbaux, vocabulaire et rédaction guidée.",
+      "coverImage": "/src/assets/images/subject_letters_1797947525872.jpg",
+      "accentHex": "#2ECC8F",
+      "sortOrder": 6,
+      "isExample": true
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch-maths-1",
+      "subjectId": "subj-maths",
+      "title": "Chapitre 1 : Calcul numérique et géométrie plane",
+      "summary": "Fractions, racines carrées, identités remarquables et théorème de Thalès.",
+      "sortOrder": 1,
+      "isExample": true
+    },
+    {
+      "id": "ch-maths-2",
+      "subjectId": "subj-maths",
+      "title": "Chapitre 2 : Équations, systèmes et fonctions affines",
+      "summary": "Résoudre des équations du 1er degré et interpréter une fonction affine.",
+      "sortOrder": 2,
+      "isExample": true
+    },
+    {
+      "id": "ch-fr-1",
+      "subjectId": "subj-francais",
+      "title": "Chapitre 1 : Grammaire, accords et rédaction",
+      "summary": "Participe passé, propositions subordonnées et plan argumentatif.",
+      "sortOrder": 1,
+      "isExample": true
+    },
+    {
+      "id": "ch-pc-1",
+      "subjectId": "subj-pc",
+      "title": "Chapitre 1 : Électricité et puissance",
+      "summary": "Loi d’Ohm, intensité, tension, énergie électrique et sécurité.",
+      "sortOrder": 1,
+      "isExample": true
+    },
+    {
+      "id": "ch-svt-1",
+      "subjectId": "subj-svt",
+      "title": "Chapitre 1 : Corps humain et santé",
+      "summary": "Digestion, absorption intestinale, sang et défense immunitaire.",
+      "sortOrder": 1,
+      "isExample": true
+    },
+    {
+      "id": "ch-hg-1",
+      "subjectId": "subj-hg",
+      "title": "Chapitre 1 : Afrique centrale et monde moderne",
+      "summary": "Décolonisation, relief du Congo et grands enjeux climatiques.",
+      "sortOrder": 1,
+      "isExample": true
+    },
+    {
+      "id": "ch-ang-1",
+      "subjectId": "subj-anglais",
+      "title": "Chapitre 1 : Grammar and Reading Essentials",
+      "summary": "Simple past, present perfect, comparatives and exam reading skills.",
+      "sortOrder": 1,
+      "isExample": true
+    }
+  ],
+  "lessons": [
+    {
+      "id": "les-maths-1",
+      "chapterId": "ch-maths-1",
+      "subjectId": "subj-maths",
+      "title": "Racines carrées et simplification rapide",
+      "summary": "Maîtriser √(a×b), extraire les carrés parfaits et rationaliser un dénominateur.",
+      "estimatedMinutes": 12,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 1,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "videoDurationSec": 0,
+      "mindMapCenter": "Racines carrées",
+      "mindMapBranches": [
+        {
+          "title": "Définition",
+          "points": [
+            "√a ≥ 0 pour tout a ≥ 0",
+            "(√a)² = a et √(a²) = |a|"
+          ]
+        },
+        {
+          "title": "Produit & Quotient",
+          "points": [
+            "√(a×b) = √a × √b",
+            "√(a/b) = √a / √b (b > 0)"
+          ]
+        },
+        {
+          "title": "Piège BEPC",
+          "points": [
+            "√(a+b) ≠ √a + √b",
+            "Toujours extraire le plus grand carré parfait"
+          ]
+        }
+      ],
+      "infographicTitle": "Carrés parfaits à connaître par cœur",
+      "infographicBlocks": [
+        {
+          "label": "√16 = 4",
+          "value": "√25 = 5",
+          "detail": "Utilisés dans 80 % des exercices de calcul."
+        },
+        {
+          "label": "√49 = 7",
+          "value": "√64 = 8",
+          "detail": "Ex. : √50 = √(25×2) = 5√2."
+        },
+        {
+          "label": "Rationaliser",
+          "value": "1/√a = √a/a",
+          "detail": "Multipliez numérateur et dénominateur par √a."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-m1-1",
+          "front": "Combien vaut √72 simplifié ?",
+          "back": "√72 = √(36 × 2) = 6√2",
+          "topicTag": "Simplification"
+        },
+        {
+          "id": "fc-m1-2",
+          "front": "√(9 + 16) est-il égal à 3 + 4 ?",
+          "back": "Non ! √(9 + 16) = √25 = 5, alors que 3 + 4 = 7.",
+          "topicTag": "Pièges"
+        },
+        {
+          "id": "fc-m1-3",
+          "front": "Comment rationaliser 3 / √5 ?",
+          "back": "(3√5) / 5",
+          "topicTag": "Rationalisation"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-m1-1",
+          "question": "Quelle est la forme simplifiée de √75 ?",
+          "options": [
+            "3√5",
+            "5√3",
+            "25√3",
+            "15√5"
+          ],
+          "correctIndex": 1,
+          "explanation": "75 = 25 × 3 donc √75 = √25 × √3 = 5√3.",
+          "topicTag": "Simplification"
+        },
+        {
+          "id": "q-m1-2",
+          "question": "Que vaut (2√3)² ?",
+          "options": [
+            "6",
+            "10",
+            "12",
+            "24"
+          ],
+          "correctIndex": 2,
+          "explanation": "(2√3)² = 2² × (√3)² = 4 × 3 = 12.",
+          "topicTag": "Calcul numérique"
+        },
+        {
+          "id": "q-m1-3",
+          "question": "Quelle écriture n’a plus de racine au dénominateur pour 2/√2 ?",
+          "options": [
+            "√2",
+            "2√2",
+            "1/2",
+            "4/√2"
+          ],
+          "correctIndex": 0,
+          "explanation": "(2√2) / (√2 × √2) = 2√2 / 2 = √2.",
+          "topicTag": "Rationalisation"
+        }
+      ]
+    },
+    {
+      "id": "les-maths-2",
+      "chapterId": "ch-maths-1",
+      "subjectId": "subj-maths",
+      "title": "Identités remarquables et factorisation",
+      "summary": "Développer et factoriser sans erreur de signe les expressions du brevet.",
+      "estimatedMinutes": 14,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 2,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Identités remarquables",
+      "mindMapBranches": [
+        {
+          "title": "Carré d’une somme",
+          "points": [
+            "(a + b)² = a² + 2ab + b²"
+          ]
+        },
+        {
+          "title": "Carré d’une différence",
+          "points": [
+            "(a - b)² = a² - 2ab + b²"
+          ]
+        },
+        {
+          "title": "Différence de carrés",
+          "points": [
+            "a² - b² = (a - b)(a + b)"
+          ]
+        }
+      ],
+      "infographicTitle": "Méthode express de factorisation",
+      "infographicBlocks": [
+        {
+          "label": "Étape 1",
+          "value": "Facteur commun",
+          "detail": "Repérez un facteur présent dans chaque terme."
+        },
+        {
+          "label": "Étape 2",
+          "value": "Identité ?",
+          "detail": "Vérifiez si l’expression a la forme a² − b²."
+        },
+        {
+          "label": "Étape 3",
+          "value": "Contrôle",
+          "detail": "Re-développez mentalement pour vérifier les signes."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-m2-1",
+          "front": "Factoriser x² − 49",
+          "back": "(x − 7)(x + 7)",
+          "topicTag": "Factorisation"
+        },
+        {
+          "id": "fc-m2-2",
+          "front": "Développer (2x − 3)²",
+          "back": "4x² − 12x + 9",
+          "topicTag": "Développement"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-m2-1",
+          "question": "Quelle est la factorisation de 9x² − 16 ?",
+          "options": [
+            "(3x − 4)²",
+            "(3x − 4)(3x + 4)",
+            "(9x − 4)(x + 4)",
+            "3(x − 4)(x + 4)"
+          ],
+          "correctIndex": 1,
+          "explanation": "9x² = (3x)² et 16 = 4², donc (3x − 4)(3x + 4).",
+          "topicTag": "Factorisation"
+        },
+        {
+          "id": "q-m2-2",
+          "question": "Développez (x + 5)² :",
+          "options": [
+            "x² + 25",
+            "x² + 5x + 25",
+            "x² + 10x + 25",
+            "x² + 10x + 10"
+          ],
+          "correctIndex": 2,
+          "explanation": "Le double produit vaut 2 × x × 5 = 10x.",
+          "topicTag": "Développement"
+        },
+        {
+          "id": "q-m2-3",
+          "question": "Dans (a − b)² = a² − 2ab + b², quel est le signe de b² ?",
+          "options": [
+            "Toujours négatif",
+            "Toujours positif",
+            "Dépend de a",
+            "Nul"
+          ],
+          "correctIndex": 1,
+          "explanation": "Le carré d’un réel b est toujours positif ou nul.",
+          "topicTag": "Signes"
+        }
+      ]
+    },
+    {
+      "id": "les-maths-3",
+      "chapterId": "ch-maths-1",
+      "subjectId": "subj-maths",
+      "title": "Théorème de Thalès et réciproque",
+      "summary": "Calculer une longueur manquante et prouver le parallélisme de deux droites.",
+      "estimatedMinutes": 16,
+      "isFree": false,
+      "isPublished": true,
+      "sortOrder": 3,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Thalès",
+      "mindMapBranches": [
+        {
+          "title": "Direct",
+          "points": [
+            "Droites parallèles → égalité des rapports",
+            "Calculer une longueur via produit en croix"
+          ]
+        },
+        {
+          "title": "Réciproque",
+          "points": [
+            "Points alignés dans le même ordre",
+            "Rapports égaux → droites parallèles"
+          ]
+        }
+      ],
+      "infographicTitle": "Conditions obligatoires à rédiger",
+      "infographicBlocks": [
+        {
+          "label": "Hypothèse 1",
+          "value": "Alignement",
+          "detail": "Citer les deux droites sécantes au sommet."
+        },
+        {
+          "label": "Hypothèse 2",
+          "value": "Parallélisme",
+          "detail": "Écrire explicitement (MN) // (BC)."
+        },
+        {
+          "label": "Conclusion",
+          "value": "3 rapports",
+          "detail": "AM/AB = AN/AC = MN/BC."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-m3-1",
+          "front": "Que sert à démontrer la réciproque de Thalès ?",
+          "back": "Que deux droites sont parallèles.",
+          "topicTag": "Thalès"
+        },
+        {
+          "id": "fc-m3-2",
+          "front": "Que faut-il vérifier en plus de l’égalité de deux rapports ?",
+          "back": "Que les points sont alignés dans le même ordre.",
+          "topicTag": "Rédaction géométrique"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-m3-1",
+          "question": "Si AM/AB = 2/5 et AC = 15 cm avec (MN)//(BC), combien vaut AN ?",
+          "options": [
+            "3 cm",
+            "5 cm",
+            "6 cm",
+            "7,5 cm"
+          ],
+          "correctIndex": 2,
+          "explanation": "AN = (2/5) × 15 = 6 cm.",
+          "topicTag": "Thalès"
+        },
+        {
+          "id": "q-m3-2",
+          "question": "Quelle rédaction est indispensable pour la réciproque de Thalès ?",
+          "options": [
+            "L’ordre d’alignement des points",
+            "La mesure de l’angle droit",
+            "Le périmètre du triangle",
+            "La bissectrice"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sans préciser que les points sont alignés dans le même ordre, la réciproque ne s’applique pas.",
+          "topicTag": "Rédaction géométrique"
+        },
+        {
+          "id": "q-m3-3",
+          "question": "Si les rapports sont différents, que conclut-on ?",
+          "options": [
+            "Les droites sont perpendiculaires",
+            "Les droites ne sont pas parallèles",
+            "Le triangle est isocèle",
+            "On ne peut rien dire"
+          ],
+          "correctIndex": 1,
+          "explanation": "Par contraposée de Thalès, les droites ne sont pas parallèles.",
+          "topicTag": "Thalès"
+        }
+      ]
+    },
+    {
+      "id": "les-maths-4",
+      "chapterId": "ch-maths-2",
+      "subjectId": "subj-maths",
+      "title": "Systèmes d’équations à deux inconnues",
+      "summary": "Substitution et combinaison linéaire appliquées aux problèmes concrets.",
+      "estimatedMinutes": 15,
+      "isFree": false,
+      "isPublished": true,
+      "sortOrder": 4,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Systèmes 2×2",
+      "mindMapBranches": [
+        {
+          "title": "Substitution",
+          "points": [
+            "Isoler x ou y quand le coefficient vaut 1"
+          ]
+        },
+        {
+          "title": "Combinaison",
+          "points": [
+            "Éliminer une inconnue en additionnant les lignes"
+          ]
+        }
+      ],
+      "infographicTitle": "Checklist de résolution",
+      "infographicBlocks": [
+        {
+          "label": "1. Choisir",
+          "value": "x et y",
+          "detail": "Nommer clairement ce que représentent les inconnues."
+        },
+        {
+          "label": "2. Résoudre",
+          "value": "Couple (x; y)",
+          "detail": "Calculer x puis remplacer pour trouver y."
+        },
+        {
+          "label": "3. Vérifier",
+          "value": "2 équations",
+          "detail": "Tester la solution dans les deux lignes initiales."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-m4-1",
+          "front": "Si x + y = 10 et x − y = 4, que vaut x ?",
+          "back": "En additionnant : 2x = 14 donc x = 7 et y = 3.",
+          "topicTag": "Combinaison"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-m4-1",
+          "question": "Quel couple vérifie x + y = 9 et x − y = 1 ?",
+          "options": [
+            "(4 ; 5)",
+            "(5 ; 4)",
+            "(6 ; 3)",
+            "(3 ; 6)"
+          ],
+          "correctIndex": 1,
+          "explanation": "5 + 4 = 9 et 5 − 4 = 1.",
+          "topicTag": "Combinaison"
+        },
+        {
+          "id": "q-m4-2",
+          "question": "Dans quel cas privilégier la substitution ?",
+          "options": [
+            "Coefficient égal à 1 ou −1",
+            "Grands nombres décimaux",
+            "Jamais au BEPC",
+            "Quand x = y seulement"
+          ],
+          "correctIndex": 0,
+          "explanation": "Isoler une inconnue dont le coefficient vaut 1 évite les fractions.",
+          "topicTag": "Substitution"
+        }
+      ]
+    },
+    {
+      "id": "les-fr-1",
+      "chapterId": "ch-fr-1",
+      "subjectId": "subj-francais",
+      "title": "Accord du participe passé sans faute",
+      "summary": "Être, avoir et verbes pronominaux expliqués pour sécuriser la dictée.",
+      "estimatedMinutes": 10,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 1,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Participe passé",
+      "mindMapBranches": [
+        {
+          "title": "Avec ÊTRE",
+          "points": [
+            "S’accorde toujours avec le sujet"
+          ]
+        },
+        {
+          "title": "Avec AVOIR",
+          "points": [
+            "Accord avec le COD seulement s’il est placé avant"
+          ]
+        }
+      ],
+      "infographicTitle": "La règle en 3 secondes",
+      "infographicBlocks": [
+        {
+          "label": "Être",
+          "value": "Sujet",
+          "detail": "Ex. : Elles sont venues tôt."
+        },
+        {
+          "label": "Avoir (COD après)",
+          "value": "Invariable",
+          "detail": "Ex. : Ils ont lu les livres."
+        },
+        {
+          "label": "Avoir (COD avant)",
+          "value": "Accord",
+          "detail": "Ex. : Les livres qu’ils ont lus."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-fr1-1",
+          "front": "Accorder : Les leçons que nous avons (réviser).",
+          "back": "révisées (COD \"que\" = les leçons, placé avant).",
+          "topicTag": "Participe passé"
+        },
+        {
+          "id": "fc-fr1-2",
+          "front": "Accorder : Elle a (manger) des mangues.",
+          "back": "mangé (COD placé après avoir).",
+          "topicTag": "Participe passé"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-fr1-1",
+          "question": "Complétez : Les lettres que Paul a ... étaient longues.",
+          "options": [
+            "écrit",
+            "écrits",
+            "écrite",
+            "écrites"
+          ],
+          "correctIndex": 3,
+          "explanation": "Le COD « que » remplace « Les lettres » (féminin pluriel) et est placé avant.",
+          "topicTag": "Participe passé"
+        },
+        {
+          "id": "q-fr1-2",
+          "question": "Complétez : Mes sœurs sont ... à Brazzaville.",
+          "options": [
+            "arrivé",
+            "arrivés",
+            "arrivées",
+            "arrivée"
+          ],
+          "correctIndex": 2,
+          "explanation": "Avec l’auxiliaire être, accord avec le sujet « Mes sœurs ».",
+          "topicTag": "Auxiliaire être"
+        },
+        {
+          "id": "q-fr1-3",
+          "question": "Dans « Ils ont compris la consigne », le participe s’accorde-t-il ?",
+          "options": [
+            "Oui, avec le sujet",
+            "Oui, avec le COD",
+            "Non, il reste invariable",
+            "Seulement au pluriel"
+          ],
+          "correctIndex": 2,
+          "explanation": "Avec avoir, le COD « la consigne » est placé après le verbe.",
+          "topicTag": "Auxiliaire avoir"
+        }
+      ]
+    },
+    {
+      "id": "les-fr-2",
+      "chapterId": "ch-fr-1",
+      "subjectId": "subj-francais",
+      "title": "Construire un plan de rédaction clair",
+      "summary": "Introduction, deux ou trois parties équilibrées et conclusion efficace.",
+      "estimatedMinutes": 11,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 2,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Expression écrite",
+      "mindMapBranches": [
+        {
+          "title": "Introduction",
+          "points": [
+            "Amener le sujet",
+            "Poser la question centrale",
+            "Annoncer le plan"
+          ]
+        },
+        {
+          "title": "Développement",
+          "points": [
+            "Une idée par paragraphe",
+            "Exemple concret du quotidien"
+          ]
+        },
+        {
+          "title": "Conclusion",
+          "points": [
+            "Bilan court",
+            "Ouverture sobre"
+          ]
+        }
+      ],
+      "infographicTitle": "Connecteurs logiques utiles",
+      "infographicBlocks": [
+        {
+          "label": "Introduire",
+          "value": "Tout d’abord",
+          "detail": "Lance clairement votre premier argument."
+        },
+        {
+          "label": "Opposer",
+          "value": "Cependant",
+          "detail": "Nuance un point de vue sans rupture brutale."
+        },
+        {
+          "label": "Conclure",
+          "value": "En définitive",
+          "detail": "Prépare le bilan final."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-fr2-1",
+          "front": "Quels sont les 3 temps d’une introduction ?",
+          "back": "1. Amorce, 2. Problématique, 3. Annonce du plan.",
+          "topicTag": "Méthodologie"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-fr2-1",
+          "question": "Que place-t-on dans un paragraphe argumentatif ?",
+          "options": [
+            "Idée + explication + exemple",
+            "Seulement une longue citation",
+            "Un titre en majuscules",
+            "La conclusion"
+          ],
+          "correctIndex": 0,
+          "explanation": "La structure idée / explication / exemple rend le texte clair et convaincant.",
+          "topicTag": "Méthodologie"
+        },
+        {
+          "id": "q-fr2-2",
+          "question": "Quel connecteur exprime une opposition ?",
+          "options": [
+            "En effet",
+            "De plus",
+            "Toutefois",
+            "Par conséquent"
+          ],
+          "correctIndex": 2,
+          "explanation": "« Toutefois » introduit une nuance ou opposition.",
+          "topicTag": "Connecteurs"
+        }
+      ]
+    },
+    {
+      "id": "les-fr-3",
+      "chapterId": "ch-fr-1",
+      "subjectId": "subj-francais",
+      "title": "Valeurs des temps du récit",
+      "summary": "Distinguer imparfait, passé simple et plus-que-parfait dans les questions.",
+      "estimatedMinutes": 13,
+      "isFree": false,
+      "isPublished": true,
+      "sortOrder": 3,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Temps du récit",
+      "mindMapBranches": [
+        {
+          "title": "Imparfait",
+          "points": [
+            "Description",
+            "Habitude",
+            "Action en cours"
+          ]
+        },
+        {
+          "title": "Passé simple",
+          "points": [
+            "Action brève et achevée",
+            "Fait progresser le récit"
+          ]
+        }
+      ],
+      "infographicTitle": null,
+      "flashcards": [
+        {
+          "id": "fc-fr3-1",
+          "front": "Quel temps pour une action de premier plan soudaine ?",
+          "back": "Le passé simple.",
+          "topicTag": "Conjugaison"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-fr3-1",
+          "question": "Dans « Il pleuvait quand le bus arriva », quelle est la valeur de « pleuvait » ?",
+          "options": [
+            "Action soudaine",
+            "Arrière-plan / durée",
+            "Futur proche",
+            "Ordre"
+          ],
+          "correctIndex": 1,
+          "explanation": "L’imparfait pose le décor en cours.",
+          "topicTag": "Conjugaison"
+        },
+        {
+          "id": "q-fr3-2",
+          "question": "Quel temps exprime l’antériorité dans le passé ?",
+          "options": [
+            "Présent",
+            "Futur simple",
+            "Plus-que-parfait",
+            "Impératif"
+          ],
+          "correctIndex": 2,
+          "explanation": "Le plus-que-parfait situe un fait avant un autre fait passé.",
+          "topicTag": "Conjugaison"
+        }
+      ]
+    },
+    {
+      "id": "les-pc-1",
+      "chapterId": "ch-pc-1",
+      "subjectId": "subj-pc",
+      "title": "La loi d’Ohm : U = R × I",
+      "summary": "Unités légales, conversions et lecture du graphique caractéristique.",
+      "estimatedMinutes": 11,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 1,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Loi d’Ohm",
+      "mindMapBranches": [
+        {
+          "title": "Formules",
+          "points": [
+            "U = R × I",
+            "I = U / R",
+            "R = U / I"
+          ]
+        },
+        {
+          "title": "Unités SI",
+          "points": [
+            "U en volt (V)",
+            "R en ohm (Ω)",
+            "I en ampère (A)"
+          ]
+        }
+      ],
+      "infographicTitle": "Conversions indispensables",
+      "infographicBlocks": [
+        {
+          "label": "mA → A",
+          "value": "÷ 1 000",
+          "detail": "250 mA = 0,25 A."
+        },
+        {
+          "label": "kΩ → Ω",
+          "value": "× 1 000",
+          "detail": "1,5 kΩ = 1 500 Ω."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-pc1-1",
+          "front": "R = 100 Ω et I = 0,2 A. Que vaut U ?",
+          "back": "U = 100 × 0,2 = 20 V",
+          "topicTag": "Loi d’Ohm"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-pc1-1",
+          "question": "Une résistance de 50 Ω est traversée par 0,4 A. Quelle est la tension U ?",
+          "options": [
+            "12,5 V",
+            "20 V",
+            "50,4 V",
+            "125 V"
+          ],
+          "correctIndex": 1,
+          "explanation": "U = R × I = 50 × 0,4 = 20 V.",
+          "topicTag": "Loi d’Ohm"
+        },
+        {
+          "id": "q-pc1-2",
+          "question": "Convertissez 500 mA en ampères :",
+          "options": [
+            "0,05 A",
+            "0,5 A",
+            "5 A",
+            "50 A"
+          ],
+          "correctIndex": 1,
+          "explanation": "500 / 1 000 = 0,5 A.",
+          "topicTag": "Unités"
+        }
+      ]
+    },
+    {
+      "id": "les-pc-2",
+      "chapterId": "ch-pc-1",
+      "subjectId": "subj-pc",
+      "title": "Puissance et énergie électrique",
+      "summary": "Calculer P = U × I et la consommation en kWh.",
+      "estimatedMinutes": 12,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 2,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Énergie électrique",
+      "mindMapBranches": [
+        {
+          "title": "Puissance",
+          "points": [
+            "P = U × I (en watts W)"
+          ]
+        },
+        {
+          "title": "Énergie",
+          "points": [
+            "E = P × t (joules ou kWh)"
+          ]
+        }
+      ],
+      "infographicTitle": "Repère rapide facture",
+      "infographicBlocks": [
+        {
+          "label": "1 kW",
+          "value": "1 000 W",
+          "detail": "Convertissez avant de multiplier par les heures."
+        },
+        {
+          "label": "1 kWh",
+          "value": "3 600 000 J",
+          "detail": "Unité affichée sur les compteurs."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-pc2-1",
+          "front": "Un fer de 1 200 W fonctionne 2 h. Énergie en kWh ?",
+          "back": "1,2 kW × 2 h = 2,4 kWh",
+          "topicTag": "Énergie"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-pc2-1",
+          "question": "Quelle formule donne la puissance électrique en continu ?",
+          "options": [
+            "P = U / I",
+            "P = U × I",
+            "P = R × I",
+            "P = E × t"
+          ],
+          "correctIndex": 1,
+          "explanation": "La puissance électrique vaut P = U × I.",
+          "topicTag": "Puissance"
+        },
+        {
+          "id": "q-pc2-2",
+          "question": "Une lampe de 100 W reste allumée 5 h. Combien consomme-t-elle ?",
+          "options": [
+            "0,5 kWh",
+            "5 kWh",
+            "20 kWh",
+            "500 kWh"
+          ],
+          "correctIndex": 0,
+          "explanation": "0,1 kW × 5 h = 0,5 kWh.",
+          "topicTag": "Énergie"
+        }
+      ]
+    },
+    {
+      "id": "les-pc-3",
+      "chapterId": "ch-pc-1",
+      "subjectId": "subj-pc",
+      "title": "Solutions acides, basiques et pH",
+      "summary": "Lire l’échelle de pH et comprendre les effets d’une dilution.",
+      "estimatedMinutes": 12,
+      "isFree": false,
+      "isPublished": true,
+      "sortOrder": 3,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Échelle de pH",
+      "mindMapBranches": [
+        {
+          "title": "Acide",
+          "points": [
+            "pH < 7",
+            "Ions H⁺ majoritaires"
+          ]
+        },
+        {
+          "title": "Neutre & Basique",
+          "points": [
+            "pH = 7 (eau pure)",
+            "pH > 7 (ions OH⁻)"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-pc3-1",
+          "front": "Que se passe-t-il quand on dilue un acide ?",
+          "back": "Son pH augmente et se rapproche de 7 sans jamais le dépasser.",
+          "topicTag": "pH"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-pc3-1",
+          "question": "Une solution de pH = 3 est :",
+          "options": [
+            "Acide",
+            "Neutre",
+            "Basique",
+            "Saturée"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tout pH strictement inférieur à 7 indique une solution acide.",
+          "topicTag": "pH"
+        },
+        {
+          "id": "q-pc3-2",
+          "question": "Quand on ajoute de l’eau pure à un acide, son pH :",
+          "options": [
+            "Diminue",
+            "Augmente vers 7",
+            "Devient égal à 14",
+            "Reste à 0"
+          ],
+          "correctIndex": 1,
+          "explanation": "La dilution diminue l’acidité et rapproche le pH de 7.",
+          "topicTag": "Dilution"
+        }
+      ]
+    },
+    {
+      "id": "les-svt-1",
+      "chapterId": "ch-svt-1",
+      "subjectId": "subj-svt",
+      "title": "La digestion et les enzymes digestives",
+      "summary": "Transformation mécanique et chimique des aliments en nutriments.",
+      "estimatedMinutes": 10,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 1,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Digestion",
+      "mindMapBranches": [
+        {
+          "title": "Bouche",
+          "points": [
+            "Mastication",
+            "Amidon → maltose (salive)"
+          ]
+        },
+        {
+          "title": "Intestin grêle",
+          "points": [
+            "Fin de digestion",
+            "Absorption des nutriments"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-svt1-1",
+          "front": "En quoi est transformé l’amidon ?",
+          "back": "En glucose (sucre simple assimilable).",
+          "topicTag": "Digestion"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-svt1-1",
+          "question": "Où se déroule principalement l’absorption des nutriments ?",
+          "options": [
+            "Dans l’estomac",
+            "Dans l’intestin grêle",
+            "Dans l’œsophage",
+            "Dans la bouche"
+          ],
+          "correctIndex": 1,
+          "explanation": "Les villosités de l’intestin grêle offrent une très grande surface d’absorption.",
+          "topicTag": "Absorption"
+        },
+        {
+          "id": "q-svt1-2",
+          "question": "Les protéines sont transformées en :",
+          "options": [
+            "Acides gras",
+            "Acides aminés",
+            "Glucose",
+            "Sels minéraux"
+          ],
+          "correctIndex": 1,
+          "explanation": "Les protéases découpent les protéines en acides aminés.",
+          "topicTag": "Digestion"
+        }
+      ]
+    },
+    {
+      "id": "les-svt-2",
+      "chapterId": "ch-svt-1",
+      "subjectId": "subj-svt",
+      "title": "La circulation sanguine et le cœur",
+      "summary": "Artères, veines, capillaires et double circulation pulmonaire/générale.",
+      "estimatedMinutes": 11,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 2,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Circulation",
+      "mindMapBranches": [
+        {
+          "title": "Artères",
+          "points": [
+            "Partent du cœur vers les organes"
+          ]
+        },
+        {
+          "title": "Veines",
+          "points": [
+            "Ramènent le sang vers le cœur"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-svt2-1",
+          "front": "Quel rôle jouent les globules rouges ?",
+          "back": "Transporter le dioxygène (O₂) grâce à l’hémoglobine.",
+          "topicTag": "Sang"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-svt2-1",
+          "question": "Quel vaisseau part toujours du cœur ?",
+          "options": [
+            "La veine",
+            "L’artère",
+            "Le nerf",
+            "Le canal"
+          ],
+          "correctIndex": 1,
+          "explanation": "Les artères acheminent le sang du cœur vers les organes.",
+          "topicTag": "Vaisseaux"
+        },
+        {
+          "id": "q-svt2-2",
+          "question": "Quelle cellule du sang défend l’organisme ?",
+          "options": [
+            "Globule rouge",
+            "Plaquette",
+            "Globule blanc (leucocyte)",
+            "Plasma"
+          ],
+          "correctIndex": 2,
+          "explanation": "Les leucocytes assurent la défense immunitaire.",
+          "topicTag": "Immunité"
+        }
+      ]
+    },
+    {
+      "id": "les-svt-3",
+      "chapterId": "ch-svt-1",
+      "subjectId": "subj-svt",
+      "title": "Hygiène alimentaire et maladies carentielles",
+      "summary": "Prévenir les carences nutritionnelles et équilibrer une ration quotidienne.",
+      "estimatedMinutes": 12,
+      "isFree": false,
+      "isPublished": true,
+      "sortOrder": 3,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "flashcards": [
+        {
+          "id": "fc-svt3-1",
+          "front": "Quels aliments sont riches en protides ?",
+          "back": "Poisson, œufs, haricots, arachides, viande.",
+          "topicTag": "Nutrition"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-svt3-1",
+          "question": "Une ration équilibrée doit contenir :",
+          "options": [
+            "Glucides, lipides, protides, eau, vitamines, sels",
+            "Uniquement des glucides",
+            "Uniquement des protides",
+            "Uniquement de l’eau"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chaque famille assure un rôle énergétique, bâtisseur ou protecteur.",
+          "topicTag": "Nutrition"
+        },
+        {
+          "id": "q-svt3-2",
+          "question": "La carence en protéines chez l’enfant peut causer :",
+          "options": [
+            "Le kwashiorkor",
+            "Le diabète",
+            "La grippe",
+            "L’appendicite"
+          ],
+          "correctIndex": 0,
+          "explanation": "Le kwashiorkor est lié à une alimentation pauvre en protéines.",
+          "topicTag": "Santé"
+        }
+      ]
+    },
+    {
+      "id": "les-hg-1",
+      "chapterId": "ch-hg-1",
+      "subjectId": "subj-hg",
+      "title": "La marche vers l’indépendance du Congo",
+      "summary": "Les étapes clés de 1944 (Brazzaville) au 15 août 1960.",
+      "estimatedMinutes": 11,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 1,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Congo 1944–1960",
+      "mindMapBranches": [
+        {
+          "title": "1944",
+          "points": [
+            "Conférence de Brazzaville"
+          ]
+        },
+        {
+          "title": "1956–1958",
+          "points": [
+            "Loi-cadre Defferre (1956)",
+            "République du Congo (28 nov. 1958)"
+          ]
+        },
+        {
+          "title": "1960",
+          "points": [
+            "Indépendance proclamée le 15 août 1960"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-hg1-1",
+          "front": "Date de proclamation de l’indépendance du Congo ?",
+          "back": "15 août 1960.",
+          "topicTag": "Repères historiques"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-hg1-1",
+          "question": "En quelle année a eu lieu la conférence de Brazzaville ?",
+          "options": [
+            "1944",
+            "1956",
+            "1958",
+            "1960"
+          ],
+          "correctIndex": 0,
+          "explanation": "La conférence de Brazzaville s’est tenue en janvier-février 1944.",
+          "topicTag": "Repères historiques"
+        },
+        {
+          "id": "q-hg1-2",
+          "question": "Quelle date marque l’indépendance de la République du Congo ?",
+          "options": [
+            "1er janvier 1960",
+            "28 novembre 1958",
+            "15 août 1960",
+            "14 juillet 1959"
+          ],
+          "correctIndex": 2,
+          "explanation": "L’indépendance est proclamée le 15 août 1960.",
+          "topicTag": "Repères historiques"
+        }
+      ]
+    },
+    {
+      "id": "les-hg-2",
+      "chapterId": "ch-hg-1",
+      "subjectId": "subj-hg",
+      "title": "Relief, fleuves et climats du Congo",
+      "summary": "Cuvette congolaise, Mayombe, fleuve Congo et climat équatorial/tropical.",
+      "estimatedMinutes": 10,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 2,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Géographie du Congo",
+      "mindMapBranches": [
+        {
+          "title": "Relief",
+          "points": [
+            "Plaine côtière",
+            "Massif du Mayombe",
+            "Plateaux Batéké",
+            "Cuvette congolaise"
+          ]
+        },
+        {
+          "title": "Hydrographie",
+          "points": [
+            "Fleuve Congo et affluents",
+            "Fleuve Kouilou-Niari"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-hg2-1",
+          "front": "Quel est le point culminant de la République du Congo ?",
+          "back": "Le mont Nabemba (1 020 m).",
+          "topicTag": "Relief"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-hg2-1",
+          "question": "Quel massif se situe entre la plaine côtière et la vallée du Niari ?",
+          "options": [
+            "Le massif du Mayombe",
+            "L’Atlas",
+            "Le Kilimandjaro",
+            "Les plateaux Batéké"
+          ],
+          "correctIndex": 0,
+          "explanation": "Le Mayombe sépare la façade atlantique de la vallée du Niari.",
+          "topicTag": "Relief"
+        },
+        {
+          "id": "q-hg2-2",
+          "question": "Quel climat domine le nord du pays ?",
+          "options": [
+            "Désertique",
+            "Équatorial humide",
+            "Polaire",
+            "Méditerranéen"
+          ],
+          "correctIndex": 1,
+          "explanation": "Le nord du Congo est traversé par l’équateur et reçoit des pluies abondantes.",
+          "topicTag": "Climat"
+        }
+      ]
+    },
+    {
+      "id": "les-hg-3",
+      "chapterId": "ch-hg-1",
+      "subjectId": "subj-hg",
+      "title": "Les institutions de la République et le citoyen",
+      "summary": "Séparation des pouvoirs et droits/devoirs du citoyen congolais.",
+      "estimatedMinutes": 11,
+      "isFree": false,
+      "isPublished": true,
+      "sortOrder": 3,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "flashcards": [
+        {
+          "id": "fc-hg3-1",
+          "front": "Citez les 3 pouvoirs d’un État de droit.",
+          "back": "Exécutif, Législatif et Judiciaire.",
+          "topicTag": "Civisme"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-hg3-1",
+          "question": "Quel pouvoir vote les lois ?",
+          "options": [
+            "Le pouvoir exécutif",
+            "Le pouvoir législatif",
+            "Le pouvoir judiciaire",
+            "La municipalité"
+          ],
+          "correctIndex": 1,
+          "explanation": "Le Parlement exerce le pouvoir législatif.",
+          "topicTag": "Civisme"
+        },
+        {
+          "id": "q-hg3-2",
+          "question": "Quel pouvoir fait appliquer la loi et tranche les litiges ?",
+          "options": [
+            "Judiciaire",
+            "Économique",
+            "Médiatique",
+            "Syndical"
+          ],
+          "correctIndex": 0,
+          "explanation": "Les cours et tribunaux relèvent du pouvoir judiciaire.",
+          "topicTag": "Civisme"
+        }
+      ]
+    },
+    {
+      "id": "les-ang-1",
+      "chapterId": "ch-ang-1",
+      "subjectId": "subj-anglais",
+      "title": "Simple Past vs Present Perfect",
+      "summary": "Choosing the right tense with time markers (yesterday, since, for).",
+      "estimatedMinutes": 10,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 1,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "mindMapCenter": "Past Tenses",
+      "mindMapBranches": [
+        {
+          "title": "Simple Past",
+          "points": [
+            "yesterday, last week, in 2020",
+            "Finished time"
+          ]
+        },
+        {
+          "title": "Present Perfect",
+          "points": [
+            "since, for, already, yet",
+            "Link to the present"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-ang1-1",
+          "front": "Since ou For devant \"2022\" ?",
+          "back": "since 2022 (point de départ précis).",
+          "topicTag": "Time markers"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-ang1-1",
+          "question": "Choose the correct sentence:",
+          "options": [
+            "I have seen him yesterday.",
+            "I saw him yesterday.",
+            "I seen him yesterday.",
+            "I see him yesterday."
+          ],
+          "correctIndex": 1,
+          "explanation": "« yesterday » impose le Simple Past : « I saw him ».",
+          "topicTag": "Simple Past"
+        },
+        {
+          "id": "q-ang1-2",
+          "question": "She has lived in Pointe-Noire ... three years.",
+          "options": [
+            "since",
+            "ago",
+            "for",
+            "last"
+          ],
+          "correctIndex": 2,
+          "explanation": "« for » s’utilise devant une durée (« three years »).",
+          "topicTag": "Time markers"
+        }
+      ]
+    },
+    {
+      "id": "les-ang-2",
+      "chapterId": "ch-ang-1",
+      "subjectId": "subj-anglais",
+      "title": "Comparatives and Superlatives",
+      "summary": "Short adjectives (-er/-est) vs long adjectives (more/the most).",
+      "estimatedMinutes": 9,
+      "isFree": true,
+      "isPublished": true,
+      "sortOrder": 2,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "flashcards": [
+        {
+          "id": "fc-ang2-1",
+          "front": "Comparative of \"good\"?",
+          "back": "better than (irregular).",
+          "topicTag": "Adjectives"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-ang2-1",
+          "question": "This lesson is ... than the previous one.",
+          "options": [
+            "more easy",
+            "easier",
+            "easiest",
+            "most easy"
+          ],
+          "correctIndex": 1,
+          "explanation": "« easy » est un adjectif court finissant par -y : « easier ».",
+          "topicTag": "Adjectives"
+        },
+        {
+          "id": "q-ang2-2",
+          "question": "The Congo River is one of the ... rivers in Africa.",
+          "options": [
+            "longer",
+            "long",
+            "longest",
+            "most long"
+          ],
+          "correctIndex": 2,
+          "explanation": "Superlatif d’un adjectif court : « the longest ».",
+          "topicTag": "Adjectives"
+        }
+      ]
+    },
+    {
+      "id": "les-ang-3",
+      "chapterId": "ch-ang-1",
+      "subjectId": "subj-anglais",
+      "title": "Reading Comprehension Strategies",
+      "summary": "Find key facts quickly and answer True/False questions with justification.",
+      "estimatedMinutes": 12,
+      "isFree": false,
+      "isPublished": true,
+      "sortOrder": 3,
+      "isExample": true,
+      "updatedAt": "2026-12-22T14:01:27.562Z",
+      "videoAsset": null,
+      "flashcards": [
+        {
+          "id": "fc-ang3-1",
+          "front": "Que faire avant de lire tout le texte ?",
+          "back": "Lire les questions pour repérer les mots-clés.",
+          "topicTag": "Reading"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q-ang3-1",
+          "question": "Which question word asks about a reason?",
+          "options": [
+            "Where",
+            "When",
+            "Why",
+            "Whose"
+          ],
+          "correctIndex": 2,
+          "explanation": "« Why » interroge sur la cause ou la raison.",
+          "topicTag": "Reading"
+        },
+        {
+          "id": "q-ang3-2",
+          "question": "What does \"Whose book is this?\" ask for?",
+          "options": [
+            "Possession",
+            "Location",
+            "Time",
+            "Price"
+          ],
+          "correctIndex": 0,
+          "explanation": "« Whose » exprime la possession (à qui).",
+          "topicTag": "Reading"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "monthlyPriceFcfa": 1000,
+    "passBepcPriceFcfa": 5000,
+    "examDateIso": "2027-07-02",
+    "whatsappPhone": "069806121",
+    "mtnMomoNumber": "069806121",
+    "airtelMoneyNumber": "055000000",
+    "paymentAccountName": "Mayélio Éditions Congo",
+    "contactEmail": "elvysmoutou6@gmail.com",
+    "legalEntityName": "Mayélio — Brazzaville, République du Congo",
+    "updatedAt": "2026-12-22T14:01:27.561Z"
+  },
+  "students": [],
+  "progress": {
+    "447f78d5-8322-4e2d-82c3-3cd95c123d46": []
+  },
+  "chapterExams": {
+    "447f78d5-8322-4e2d-82c3-3cd95c123d46": []
+  },
+  "payments": [],
+  "deletionRequests": [],
+  "adminCredential": null,
+  "adminEnvSessionVersion": 1
+}

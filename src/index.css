@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-mayelio-bg: #0B1026;
+  --color-mayelio-bg-deep: #1D1440;
+  --color-mayelio-surface: #141A36;
+  --color-mayelio-surface-elevated: #1A2145;
+  --color-mayelio-border: rgba(247, 243, 232, 0.12);
+  --color-mayelio-gold: #F5C451;
+  --color-mayelio-gold-soft: #F9DC8E;
+  --color-mayelio-green: #2ECC8F;
+  --color-mayelio-ivory: #F7F3E8;
+  --color-mayelio-muted: #BEB9AC;
+}
+
+@layer base {
+  html {
+    background-color: #0B1026;
+    color: #F7F3E8;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100vh;
+    background: linear-gradient(155deg, #0B1026 0%, #121436 52%, #1D1440 100%);
+    background-attachment: fixed;
+    color: #F7F3E8;
+    letter-spacing: 0.006em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    font-family: var(--font-sans);
+  }
+}
+
+.mayelio-glass {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.025) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(245, 196, 81, 0.22);
+}
+
+.mayelio-card {
+  background: rgba(20, 26, 54, 0.86);
+  border: 1px solid rgba(247, 243, 232, 0.1);
+}
+
+.mayelio-gold-card {
+  background: linear-gradient(135deg, #2B210B 0%, #5B4312 36%, #9C7521 68%, #2E230C 100%);
+  border: 1px solid rgba(245, 196, 81, 0.65);
+}
+
+/* Golden crack animation (< 750ms, compositor-only transform & opacity) */
+@keyframes crack-flash {
+  0% {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+  28% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+  70% {
+    opacity: 0.95;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes crack-card-shake {
+  0% { transform: scale(1); }
+  20% { transform: scale(0.975) rotate(-0.6deg); }
+  45% { transform: scale(1.01) rotate(0.5deg); }
+  75% { transform: scale(0.995) rotate(-0.2deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+.animate-crack-flash {
+  animation: crack-flash 680ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-crack-card {
+  animation: crack-card-shake 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes sheet-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sheet-enter {
+  animation: sheet-enter 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* 3D Flashcard flip using compositor transform only */
+.flashcard-stage {
+  perspective: 1100px;
+}
+
+.flashcard-inner {
+  transform-style: preserve-3d;
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.flashcard-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-crack-flash,
+  .animate-crack-card,
+  .animate-sheet-enter,
+  .flashcard-inner {
+    animation: none !important;
+    transition: none !important;
+  }
+}

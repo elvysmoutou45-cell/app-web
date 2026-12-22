@@ -1,0 +1,6 @@
+{
+  "name": "Mayélio",
+  "description": "Application web installable (PWA) de révision pour le BEPC (3e) au Congo-Brazzaville : vitrines par matière, leçons multimédias, quiz, évaluation sur 20, mode hors ligne et gestion administrateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,4 @@
+/*
+  Règle SPA Cloudflare Pages : redirige toutes les routes vers index.html (200)
+*/
+/*    /index.html   200

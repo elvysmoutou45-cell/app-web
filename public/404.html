@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mayélio — Redirection</title>
+    <script>
+      // Redirection SPA compatible GitHub Pages (sous-dossier ou domaine personnalisé)
+      var path = window.location.pathname;
+      var base = path.split('/').slice(0, -1).join('/') || '/';
+      window.location.replace(window.location.origin + (base.endsWith('/') ? base : base + '/') + window.location.search + window.location.hash);
+    </script>
+  </head>
+  <body style="background:#0B1026;color:#F7F3E8;font-family:sans-serif;padding:24px;">
+    Redirection vers Mayélio…
+  </body>
+</html>
